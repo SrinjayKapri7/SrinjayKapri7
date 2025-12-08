@@ -4,7 +4,7 @@
 
 🔭 I’m currently employed as a Software Engineer at Yactraq.
 
-🌱 Exploring Data Science and AI — passionate about transforming data into intelligent solutions.
+🌱 Exploring the frontiers of Generative AI and Machine Learning, building innovative solutions, and continuously learning to push the boundaries of intelligent systems.
 
 📫 Reach me at: **srinjayayan1262000@gmail.com**
 
