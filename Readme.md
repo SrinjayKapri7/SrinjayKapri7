@@ -4,7 +4,7 @@
 
 👋 Hi, I'm Srinjay, a Software Engineer with 3+ years of experience building full-stack and LLM-powered products.
 
-🔭 Software Engineer at **Yactraq**, integrating LLMs into email and call-processing pipelines (sentiment analysis, LLM call scoring, rules-engine tuning, +30% scoring accuracy).
+🔭 Software Engineer at **Yactraq**, building LLM-based quality scoring for calls, emails and chats, plus LLM-powered sentiment analysis.
 
 🚀 **Featured project: [Text-to-SQL Analytics Agent](https://github.com/SrinjayKapri7/text2sql-agent)** · **[Live demo](https://text2sql-agent-topaz.vercel.app)**
 
